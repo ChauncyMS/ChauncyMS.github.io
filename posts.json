@@ -1,0 +1,10 @@
+[
+  {
+    "id": "welcome",
+    "title": "欢迎来到 fake bird",
+    "date": "2026-12-04",
+    "file": "posts/welcome.md",
+    "excerpt": "这是示例帖，可以删掉。以后把自己的日志写成 Markdown 放进 posts/，这里就会多出一篇。",
+    "cover": "images/cover.jpg"
+  }
+]
