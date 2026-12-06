@@ -1,1 +1,166 @@
-<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>丢丢cha · 个人名片</title><style>*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:#050608;color:#fff;font-family:Inter,-apple-system,BlinkMacSystemFont,sans-serif;padding:24px}.card{position:relative;width:min(380px,100%);border-radius:28px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.06);backdrop-filter:blur(22px);overflow:hidden;padding:22px;box-shadow:0 24px 64px rgba(0,0,0,.55)}.card::before,.card::after{content:'';position:absolute;border-radius:50%;filter:blur(28px)}.card::before{width:230px;height:230px;left:-72px;top:-64px;background:radial-gradient(circle at 30% 30%,#7a7bff,#4f46e5 62%,transparent 70%)}.card::after{width:210px;height:210px;right:-58px;top:22%;background:radial-gradient(circle at 30% 30%,#ff7ac8,#ff3d8a 62%,transparent 70%);opacity:.62}.top{display:flex;justify-content:space-between;font-family:ui-monospace,monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.82);margin-bottom:22px;position:relative}.hero{display:flex;gap:18px;position:relative}.orb{width:72px;height:72px;flex:none;border-radius:24px;display:grid;place-items:center;font-size:32px;font-weight:800;background:linear-gradient(135deg,#818cf8,#6366f1 38%,#ec4899 78%,#f59e0b);border:1px solid rgba(255,255,255,.35)}.kicker{font-size:10px;letter-spacing:.22em;color:rgba(255,255,255,.62);font-weight:700;margin:0 0 6px}h1{margin:0;font-size:44px;line-height:.95;letter-spacing:-.04em}.role{display:inline-block;margin-top:10px;padding:7px 11px;border-radius:999px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.14);font-size:12px;font-weight:600}.rule{height:1px;background:linear-gradient(90deg,rgba(255,255,255,.22),transparent);margin:20px 0;position:relative}.bio{margin:0;font-size:15.5px;line-height:1.65;color:rgba(255,255,255,.88);position:relative}.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px;position:relative}.tag{padding:8px 12px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);font-size:12.5px;font-weight:600}</style></head><body><div class="card"><div class="top"><span>● 丢丢cha · 个人名片</span><span>EST · 2026</span></div><div class="hero"><div class="orb">丢</div><div><p class="kicker">HELLO, I'M</p><h1>丢丢cha</h1><span class="role">前端开发者</span></div></div><div class="rule"></div><p class="bio">喜欢把想法变成好用的小工具，正在学习 vibe coding。</p><div class="tags"><span class="tag">React</span><span class="tag">Python</span><span class="tag">设计</span></div></div></body></html>
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>丢丢cha · 个人名片</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&family=CaslonIonic&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+html{scroll-behavior:smooth}
+body{background:#05060c;color:#fff;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.ga-root{width:100%;min-height:100dvh;background:#05060c;color:#fff;overflow-x:hidden}
+.ga-expanded{position:relative;min-height:100dvh;padding:18px 20px 56px;overflow:hidden;isolation:isolate}
+.ga-aurora{position:fixed;inset:0;background:#05060c;z-index:0;overflow:hidden;pointer-events:none}
+.ga-blob{position:absolute;border-radius:50%;filter:blur(80px);will-change:transform}
+.ga-blob--teal{width:52vw;height:52vw;min-width:360px;min-height:360px;left:-10%;top:-14%;background:#2de2c4;opacity:.42;animation:d1 34s ease-in-out infinite alternate}
+.ga-blob--blue{width:48vw;height:48vw;min-width:340px;min-height:340px;right:-8%;top:8%;background:#3ab8ff;opacity:.40;animation:d2 40s ease-in-out infinite alternate}
+.ga-blob--violet{width:54vw;height:54vw;min-width:360px;min-height:360px;left:18%;bottom:-22%;background:#8b6cff;opacity:.42;animation:d3 44s ease-in-out infinite alternate}
+.ga-blob--pink{width:38vw;height:38vw;min-width:280px;min-height:280px;right:8%;bottom:-10%;background:#ff5ca8;opacity:.30;animation:d4 28s ease-in-out infinite alternate}
+.ga-ribbon{position:absolute;left:-20%;width:140%;height:190px;filter:blur(48px);border-radius:999px;transform:rotate(-16deg)}
+.ga-ribbon--1{top:22%;background:linear-gradient(90deg,transparent,rgba(58,184,255,.20),rgba(139,108,255,.16),transparent);animation:ra 36s ease-in-out infinite alternate}
+.ga-ribbon--2{top:58%;background:linear-gradient(90deg,transparent,rgba(45,226,196,.16),rgba(255,92,168,.14),transparent);transform:rotate(-12deg);animation:rb 42s ease-in-out infinite alternate}
+.ga-grain{position:absolute;inset:0;opacity:.055;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.7'/%3E%3C/svg%3E")}
+@keyframes d1{from{transform:translate(0,0) scale(1)}to{transform:translate(8vw,6vh) scale(1.08)}}
+@keyframes d2{from{transform:translate(0,0) scale(1)}to{transform:translate(-7vw,10vh) scale(1.06)}}
+@keyframes d3{from{transform:translate(0,0) scale(1)}to{transform:translate(-6vw,-8vh) scale(1.1)}}
+@keyframes d4{from{transform:translate(0,0) scale(1)}to{transform:translate(-5vw,-6vh) scale(1.07)}}
+@keyframes ra{from{transform:rotate(-16deg) translateX(-3%)}to{transform:rotate(-16deg) translateX(3%)}}
+@keyframes rb{from{transform:rotate(-12deg) translateX(3%)}to{transform:rotate(-12deg) translateX(-3%)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ga-wrap{position:relative;z-index:1;max-width:1020px;margin:0 auto}
+.ga-card{position:relative;border-radius:24px;background:rgba(255,255,255,.07);backdrop-filter:blur(18px) saturate(170%);-webkit-backdrop-filter:blur(18px) saturate(170%);border:1px solid rgba(255,255,255,.14);box-shadow:0 20px 60px rgba(0,0,0,.42),0 1px 0 rgba(255,255,255,.16) inset;overflow:hidden}
+.ga-card::before{content:'';position:absolute;inset:0;background:linear-gradient(112deg,rgba(255,255,255,.14),transparent 38%,rgba(255,255,255,.05) 62%,transparent 78%);pointer-events:none}
+.ga-card::after{content:'';position:absolute;inset:0;border-radius:inherit;padding:1px;background:conic-gradient(from 130deg,rgba(255,255,255,.75),rgba(255,255,255,.08) 30%,rgba(45,226,196,.55) 55%,rgba(255,255,255,.08) 80%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.ga-nav{position:sticky;top:14px;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-radius:999px;background:rgba(255,255,255,.07);backdrop-filter:blur(18px) saturate(170%);-webkit-backdrop-filter:blur(18px) saturate(170%);border:1px solid rgba(255,255,255,.16);box-shadow:0 12px 36px rgba(0,0,0,.35),0 1px 0 rgba(255,255,255,.16) inset}
+.ga-logo{display:inline-flex;align-items:center;gap:10px;color:#fff;font-weight:700;font-size:15px;min-height:44px;background:none;border:none;cursor:pointer;font-family:inherit}
+.ga-logo-mark{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-size:15px;background:linear-gradient(135deg,#2de2c4,#3ab8ff 45%,#8b6cff 80%);color:#041018;border:1px solid rgba(255,255,255,.5)}
+.ga-links{display:flex;align-items:center;gap:2px;overflow-x:auto;scrollbar-width:none}
+.ga-links::-webkit-scrollbar{display:none}
+.ga-links button{color:rgba(255,255,255,.78);font-size:13px;padding:10px 12px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center;white-space:nowrap;flex:none;background:none;border:none;cursor:pointer;font-family:inherit}
+.ga-links button:hover{background:rgba(255,255,255,.09);color:#fff}
+.ga-hero{display:grid;gap:34px;margin-top:48px;scroll-margin-top:90px}
+.ga-eyebrow{margin:0;display:flex;align-items:center;gap:10px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.68)}
+.ga-eyebrow::before{content:'';width:22px;height:1px;background:linear-gradient(90deg,#2de2c4,#3ab8ff);flex:none}
+.ga-title{margin:20px 0 16px;font-size:clamp(38px,10.5vw,64px);line-height:1.02;font-weight:700;letter-spacing:-.03em;text-wrap:balance}
+.ga-accent{font-style:italic;font-weight:500;font-family:Georgia,serif;background:linear-gradient(90deg,#2de2c4,#3ab8ff 30%,#8b6cff 62%,#ff5ca8);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.04em}
+.ga-lead{margin:0;font-size:15.5px;line-height:1.7;color:rgba(255,255,255,.72);max-width:38ch}
+.ga-intro{padding:22px;margin-top:28px}
+.ga-card-label{margin:0 0 12px;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.6);display:flex;align-items:center;gap:8px}
+.ga-card-label::before{content:'';width:16px;height:1px;background:linear-gradient(90deg,#ff5ca8,#8b6cff)}
+.ga-bio{margin:0;font-size:15.5px;line-height:1.65;color:rgba(255,255,255,.92)}
+.ga-tags{margin-top:16px;display:flex;flex-wrap:wrap;gap:8px}
+.ga-tag{padding:8px 13px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);font-size:12.5px;font-weight:600;color:#fff}
+.ga-actions{margin-top:20px;display:flex;flex-wrap:wrap;gap:10px}
+.ga-btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;border-radius:999px;font-size:14px;font-weight:650;text-decoration:none;border:none;cursor:pointer;font-family:inherit}
+.ga-btn-primary{background:linear-gradient(90deg,#2de2c4,#3ab8ff 45%,#8b6cff);color:#04121a;box-shadow:0 10px 28px rgba(58,184,255,.28),0 1px 0 rgba(255,255,255,.5) inset}
+.ga-btn-ghost{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.2)!important;color:#fff}
+.ga-portrait{display:flex;flex-direction:column;align-items:center;gap:18px}
+.ga-orb-wrap{position:relative;width:min(220px,56vw);aspect-ratio:1;margin-top:6px}
+.ga-halo{position:absolute;inset:-14px;border-radius:50%;background:conic-gradient(from 0deg,transparent 0 18%,rgba(45,226,196,.85) 32%,transparent 44%,rgba(58,184,255,.75) 62%,transparent 76%);filter:blur(3px);animation:spin 22s linear infinite}
+.ga-orb{position:absolute;inset:0;border-radius:50%;display:grid;place-items:center;font-size:76px;font-weight:700;color:#fff;background:radial-gradient(circle at 30% 28%,rgba(255,255,255,.55),transparent 42%),linear-gradient(145deg,#2de2c4,#3ab8ff 42%,#8b6cff 78%,#ff5ca8);border:1px solid rgba(255,255,255,.55);box-shadow:0 24px 70px rgba(58,184,255,.32),0 1px 0 rgba(255,255,255,.55) inset}
+.ga-orb-shine{position:absolute;inset:0;border-radius:50%;background:linear-gradient(130deg,rgba(255,255,255,.32),transparent 38%)}
+.ga-strip{width:100%;max-width:360px;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:14px;border-radius:20px;background:rgba(255,255,255,.07);backdrop-filter:blur(18px) saturate(170%);border:1px solid rgba(255,255,255,.14)}
+.ga-strip-item{min-width:0;text-align:center}
+.ga-strip-item b{display:block;font-size:14px;line-height:1.25;white-space:nowrap}
+.ga-strip-item span{display:block;margin-top:5px;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.55)}
+.ga-section{margin-top:72px;scroll-margin-top:90px}
+.ga-section-head{margin-bottom:22px}
+.ga-h2{margin:16px 0 0;font-size:clamp(26px,6.5vw,38px);line-height:1.1;letter-spacing:-.02em}
+.ga-grid{display:grid;gap:16px}
+.ga-skill{padding:22px;min-height:150px}
+.ga-skill-no{margin:0 0 18px;font-size:10.5px;letter-spacing:.2em;color:rgba(255,255,255,.5)}
+.ga-skill-title{margin:0;font-size:20px}
+.ga-skill-desc{margin:10px 0 0;font-size:13.5px;line-height:1.65;color:rgba(255,255,255,.68)}
+.ga-about-card{padding:22px}
+.ga-about-text{margin:0 0 12px;font-size:14.5px;line-height:1.7;color:rgba(255,255,255,.88)}
+.ga-about-muted{color:rgba(255,255,255,.62);margin-bottom:0}
+.ga-timeline{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:18px}
+.ga-timeline li{padding-left:16px;border-left:1px solid rgba(255,255,255,.14)}
+.ga-timeline-time{display:block;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.55);margin-bottom:6px}
+.ga-timeline p{margin:0;font-size:13.5px;line-height:1.7;color:rgba(255,255,255,.82)}
+.ga-work-card,.ga-note-card,.ga-contact-card{padding:22px;min-height:170px}
+.ga-note-date{margin:0 0 14px;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.55);display:flex;align-items:center;gap:10px}
+.ga-note-date::before{content:'';width:22px;height:1px;background:linear-gradient(90deg,#2de2c4,#ff5ca8)}
+.ga-contact-value{margin:0;font-size:18px;font-weight:700;word-break:break-word}
+.ga-footer{margin-top:52px;text-align:center;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.42)}
+.mono{font-family:'IBM Plex Mono',Menlo,Consolas,monospace}
+.clickable{cursor:pointer}
+.detail{display:none}
+@media (min-width:760px){.ga-grid--skills,.ga-grid--works,.ga-grid--notes,.ga-grid--contact{grid-template-columns:repeat(3,1fr)}.ga-grid--about{grid-template-columns:1.1fr .9fr}}
+@media (min-width:860px){.ga-expanded{padding:22px 36px 64px}.ga-hero{grid-template-columns:1.08fr .92fr;gap:56px;margin-top:64px;align-items:center}.ga-intro{padding:26px}}
+@media (max-width:640px){.ga-expanded{padding:16px 16px 48px}.ga-hero{margin-top:34px}.ga-title{font-size:clamp(34px,10vw,44px)}.ga-nav{flex-wrap:wrap;row-gap:4px;padding:10px 12px}.ga-links{width:100%;overflow:visible;flex-wrap:wrap;justify-content:space-between;gap:0}.ga-links button{padding:8px 6px;font-size:12px}}
+@media (prefers-reduced-motion: reduce){.ga-blob,.ga-ribbon,.ga-halo{animation:none!important}.ga-btn{transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<main class="ga-root">
+<section class="ga-expanded">
+<div class="ga-aurora" aria-hidden="true"><div class="ga-blob ga-blob--teal"/><div class="ga-blob ga-blob--blue"/><div class="ga-blob ga-blob--violet"/><div class="ga-blob ga-blob--pink"/><div class="ga-ribbon ga-ribbon--1"/><div class="ga-ribbon ga-ribbon--2"/><div class="ga-grain"/></div>
+<div class="ga-wrap">
+<nav class="ga-nav"><button class="ga-logo" onclick="goAnchor('home')" aria-label="丢丢cha 个人主页"><span class="ga-logo-mark">丢</span><span>丢丢cha</span></button>
+<div class="ga-links"><button onclick="goAnchor('home')">主页</button><button onclick="goAnchor('about')">关于</button><button onclick="goAnchor('skills')">技能</button><button onclick="goAnchor('works')">作品</button><button onclick="goAnchor('notes')">笔记</button><button onclick="goAnchor('contact')">联系</button></div></nav>
+
+<div id="homeView">
+<section id="home" class="ga-hero">
+<div class="ga-copy">
+<p class="ga-eyebrow mono">前端开发者 · 个人主页</p>
+<h1 class="ga-title">把想法变成<br/>好用的<span class="ga-accent">小工具</span></h1>
+<p class="ga-lead">前端开发，喜欢把模糊的想法做成真正能点开用的东西。正在学习 vibe coding，和 AI 一起把想法落地。</p>
+<article class="ga-card ga-intro"><p class="ga-card-label mono">关于我 About</p><p class="ga-bio">喜欢把想法变成好用的小工具，正在学习 vibe coding。</p><div class="ga-tags"><span class="ga-tag">React</span><span class="ga-tag">Python</span><span class="ga-tag">设计</span></div><div class="ga-actions"><button class="ga-btn ga-btn-primary" onclick="goAnchor('contact')">联系我</button><a class="ga-btn ga-btn-ghost" href="https://github.com/chauncyms" target="_blank" rel="noreferrer">GitHub</a></div></article>
+</div>
+<div class="ga-portrait"><div class="ga-orb-wrap"><div class="ga-halo"/><div class="ga-orb">丢</div><div class="ga-orb-shine"/></div><div class="ga-strip"><div class="ga-strip-item"><b>2026</b><span class="mono">Year · 年</span></div><div class="ga-strip-item"><b>持续学习</b><span class="mono">Learning</span></div><div class="ga-strip-item"><b>前端开发</b><span class="mono">前端开发者</span></div></div></div>
+</section>
+
+<section id="about" class="ga-section"><div class="ga-section-head"><p class="ga-eyebrow mono">关于 About</p><h2 class="ga-h2">我是谁，<em class="ga-accent">在学什么</em></h2></div>
+<div class="ga-grid ga-grid--about"><article class="ga-card ga-about-card"><p class="ga-card-label mono">关于 About</p><p class="ga-about-text">我是丢丢cha，前端开发者。喜欢把想法变成好用的小工具，正在学习 vibe coding。</p><p class="ga-about-text">平时喜欢把那些重复、麻烦的事，做成简单好用的小页面：自己用得顺手，也能分享给别人点开试试。</p><p class="ga-about-text ga-about-muted">我信先做一版能用的，再一点点改，比空想更靠谱。现在就是这么走的。</p></article>
+<article class="ga-card ga-about-card"><p class="ga-card-label mono">在学时间线 Timeline</p><ul class="ga-timeline"><li><span class="ga-timeline-time mono">起步</span><p>开始学 React 和 Python，把想法先做成最小可用的样子。</p></li><li><span class="ga-timeline-time mono">在学</span><p>正在学 vibe coding：你说需求、AI 写代码、我来试和改。</p></li><li><span class="ga-timeline-time mono">正在做</span><p>持续做小工具和个人主页，边做边记，越做越顺手。</p></li></ul></article></div></section>
+
+<section id="skills" class="ga-section"><div class="ga-section-head"><p class="ga-eyebrow mono">技能 Skills</p><h2 class="ga-h2">我会<em class="ga-accent">这些事</em></h2></div>
+<div class="ga-grid ga-grid--skills">
+<article class="ga-card ga-skill clickable" onclick="openSkill(0)"><p class="ga-skill-no mono">01</p><h3 class="ga-skill-title">英语四级</h3><p class="ga-skill-desc">已通过四级考试，词汇和读写都在日常使用里继续打磨。</p><p class="ga-skill-desc" style="margin-top:14px;color:rgba(255,255,255,.85);font-weight:600">点开看详情 →</p></article>
+<article class="ga-card ga-skill clickable" onclick="openSkill(1)"><p class="ga-skill-no mono">02</p><h3 class="ga-skill-title">波轮洗衣机清洗</h3><p class="ga-skill-desc">熟悉清洗流程，从拆洗到保养都做过，讲究干净和细节。</p><p class="ga-skill-desc" style="margin-top:14px;color:rgba(255,255,255,.85);font-weight:600">点开看详情 →</p></article>
+</div></section>
+
+<section id="works" class="ga-section"><div class="ga-section-head"><p class="ga-eyebrow mono">作品 Works</p><h2 class="ga-h2">做过<em class="ga-accent">的小东西</em></h2></div>
+<div class="ga-grid ga-grid--works"><article class="ga-card ga-work-card clickable" onclick="openWork()"><p class="ga-skill-no mono">01</p><h3 class="ga-skill-title">80亿分之一</h3><p class="ga-skill-desc">一个在打磨中的小作品，以后会放链接。</p><div class="ga-tags"><span class="ga-tag">个人项目</span><span class="ga-tag">作品</span></div><p class="ga-skill-desc" style="margin-top:14px;color:rgba(255,255,255,.85);font-weight:600">点开看详情 →</p></article></div></section>
+
+<section id="notes" class="ga-section"><div class="ga-section-head"><p class="ga-eyebrow mono">笔记 Notes</p><h2 class="ga-h2">边做<em class="ga-accent">边记</em></h2></div>
+<div class="ga-grid ga-grid--notes"><article class="ga-card ga-note-card clickable" onclick="openNote()"><p class="ga-note-date mono">2026 · 12</p><h3 class="ga-skill-title">jotsy 近期复盘</h3><p class="ga-skill-desc">近期在 jotsy 上的复盘记录，把正在做的事和学到的东西理一理。</p><p class="ga-skill-desc" style="margin-top:14px;color:rgba(255,255,255,.85);font-weight:600">点开看详情 →</p></article></div></section>
+
+<section id="contact" class="ga-section"><div class="ga-section-head"><p class="ga-eyebrow mono">联系 Contact</p><h2 class="ga-h2">先把想法，<em class="ga-accent">变成真的</em></h2></div>
+<div class="ga-grid ga-grid--contact">
+<article class="ga-card ga-contact-card"><p class="ga-card-label mono">邮箱 Email</p><p class="ga-contact-value"><a href="mailto:3258516374@qq.com" style="color:#fff;text-decoration:underline">3258516374@qq.com</a></p><p class="ga-skill-desc">点开就能写邮件，欢迎来信。</p></article>
+<article class="ga-card ga-contact-card"><p class="ga-card-label mono">GitHub</p><p class="ga-contact-value">@chauncyms</p><p class="ga-skill-desc">代码和小页面放这里，点开就能看。</p><div class="ga-actions"><a class="ga-btn ga-btn-primary" href="https://github.com/chauncyms" target="_blank" rel="noreferrer">打开 GitHub</a></div></article>
+<article class="ga-card ga-contact-card"><p class="ga-card-label mono">社交 Social</p><p class="ga-contact-value">你常用的平台（占位）</p><p class="ga-skill-desc">把你的主页链接粘进来就行，示例位先空着。</p><div class="ga-actions"><button class="ga-btn ga-btn-ghost" onclick="goAnchor('home')">回到顶部</button></div></article>
+</div><footer class="ga-footer mono">丢丢cha · 2026 · 前端开发者</footer></section>
+</div>
+
+<div id="detailView" class="detail">
+<section class="ga-hero" style="display:block">
+<p class="ga-eyebrow mono" id="dEyebrow">详情</p>
+<h1 class="ga-title" id="dTitle" style="font-size:clamp(30px,8vw,52px);margin-top:18px">标题</h1>
+<p class="ga-lead mono" id="dMeta" style="font-size:12px;letter-spacing:.14em;text-transform:uppercase">meta</p>
+<article class="ga-card" style="padding:24px;margin-top:28px"><div id="dLines"></div><div class="ga-tags" id="dTags"></div><div class="ga-actions"><button class="ga-btn ga-btn-primary" id="dBack">返回</button></div></article>
+</section>
+</div>
+</div>
+</section>
+</main>
+<script>
+const SKILLS=[
+{name:'英语四级',desc:'已通过四级考试，词汇和读写都在日常使用里继续打磨。',lines:['已经通过英语四级考试。现在日常还会继续看英文资料、练读写，把词汇放在真实使用里保持。','后续想继续提高听说，读东西的时候顺手记下新词，慢慢攒自己的语料。'],tags:['英语','四级','日常使用']},
+{name:'波轮洗衣机清洗',desc:'熟悉清洗流程，从拆洗到保养都做过，讲究干净和细节。',lines:['熟悉波轮洗衣机的清洗流程，从日常清洁、除垢到拆洗保养都做过，步骤讲究干净和细节。','注重效率和卫生，清洗后还会检查是否干净到位，必要时会多做一轮冲洗。'],tags:['清洗','保养','细节']}
+];
+let pendingAnchor=null;
+function goAnchor(id){if(document.getElementById('detailView').style.display==='block'){document.getElementById('detailView').style.display='none';document.getElementById('homeView').style.display='block';pendingAnchor=id;setTimeout(()=>{document.getElementById(id)?.scrollIntoView({behavior:'smooth'});pendingAnchor=null;},30);}else{document.getElementById(id)?.scrollIntoView({behavior:'smooth'});}}
+function showDetail(eyebrow,title,meta,lines,tags,backId){document.getElementById('homeView').style.display='none';const dv=document.getElementById('detailView');dv.style.display='block';document.getElementById('dEyebrow').textContent=eyebrow;document.getElementById('dTitle').textContent=title;document.getElementById('dMeta').textContent=meta;document.getElementById('dLines').innerHTML=lines.map((l,i)=>'<p class="'+(i===lines.length-1?'ga-about-text ga-about-muted':'ga-about-text')+'">'+l+'</p>').join('');document.getElementById('dTags').innerHTML=tags.map(t=>'<span class="ga-tag">'+t+'</span>').join('');const b=document.getElementById('dBack');b.textContent='返回';b.onclick=()=>goAnchor(backId);window.scrollTo({top:0});}
+function openSkill(i){const s=SKILLS[i];showDetail('技能 Skills',s.name,s.desc,s.lines,s.tags,'skills');}
+function openWork(){showDetail('作品 Works','80亿分之一','一个在打磨中的小作品，以后会放链接',['80亿分之一是我正在打磨的一个小作品，现在先把名字和想法记下来。','后续会把成品链接放这里，打开就能直接试用。现在先留一个位置，继续迭代中。'],['个人项目','作品'],'works');}
+function openNote(){showDetail('笔记 Notes','jotsy 近期复盘','2026 · 12',['近期在 jotsy 上的复盘记录，把正在做的事和学到的东西理一理。','这次先写个开头，后续继续把复盘内容补全，这里是占位正文，之后替换成真实记录。','复盘的重点是把麻烦事做成小工具，先做一版能用的，再一点点改。'],['复盘','jotsy','记录'],'notes');}
+</script>
+</body>
+</html>
